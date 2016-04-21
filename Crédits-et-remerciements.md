@@ -1,0 +1,42 @@
+## Références et inspirations
+
+De nombreuses références m’ont inspiré et aidé pour élaborer cette feuille de styles :
+
+* [https://github.com/redroot/holmes/blob/master/holmes.css](https://github.com/redroot/holmes/blob/master/holmes.css)
+* [https://github.com/karlgroves/diagnostic.css](https://github.com/karlgroves/diagnostic.css)
+* [http://www.w3.org/TR/html5/obsolete.html#obsolete](http://www.w3.org/TR/html5/obsolete.html#obsolete)
+* [https://github.com/nternetinspired/debug-css](https://github.com/nternetinspired/debug-css)
+* [https://yahoo.github.io/debugCSS/](https://yahoo.github.io/debugCSS/)
+* [http://meyerweb.com/eric/tools/css/diagnostics/](http://meyerweb.com/eric/tools/css/diagnostics/)
+* [http://accessites.org/site/2006/07/big-red-angry-text/](http://accessites.org/site/2006/07/big-red-angry-text/)
+* [http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html)
+* [https://github.com/Heydon/REVENGE.CSS](https://github.com/Heydon/REVENGE.CSS)
+* [https://code.google.com/p/qa-style-sheet/](https://code.google.com/p/qa-style-sheet/)
+* Mémento « Sites web — Les bonnes pratiques »
+* « Intégration Web, les bonnes pratiques », pages 335/336
+
+Je tiens à signaler que l’idée n’est ni neuve, ni de moi (la proposition d’Eric Meyer date de 2007, et l’article de Marco Battilana de Juillet 2006 !). J’ai simplement pensé qu’il était possible d’aller beaucoup plus loin, alors je l’ai fait. Je vous invite à lire [mon article](http://www.ffoodd.fr/a11y-cssun-credo/) pour en apprendre plus sur la genèse de ce projet.
+
+## Contributeurs
+
+Ils ont beaucoup aidé :
+
+* [@HugoGiraudel](https://twitter.com/HugoGiraudel)
+* [@7studio](https://twitter.com/7studio)
+* [@Heydon](https://twitter.com/heydonworks)
+* [@nico3333fr](https://twitter.com/Nico3333fr)
+* [@kloh-fr](https://twitter.com/klohFR)
+* [@GaetanBt](https://twitter.com/GaetanBt)
+* [@a5e](https://github.com/a5e)
+
+Et ils ont pris le temps d’ouvrir des issues :
+
+* [@goetsu](https://twitter.com/goetsu)
+* [@Twikito](https://twitter.com/twikito)
+* [@olamedia](https://github.com/olamedia)
+* [@bartveneman](http://bveneman.nl/)
+* [@olivares](https://twitter.com/olivares)
+* [@vibby](https://twitter.com/vibby0)
+* [@accesbilis](https://twitter.com/accesbilis)
+
+Merci à tous !
