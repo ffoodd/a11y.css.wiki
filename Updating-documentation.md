@@ -1,17 +1,22 @@
-You can launch `gulp docs`, which will generate the whole documentation *via* both SassDoc and Hologram.
+Install dependencies:
 
-# Building SassDoc
+```
+npm install
+bundle install
+```
+
+You can then launch `gulp docs`, which will generate the whole documentation *via* both [SassDoc](http://sassdoc.com) and [Hologram](https://github.com/trulia/hologram).
+
+## SassDoc
 
 ```sh
-$ npm install
-$ node_modules/sassdoc/bin/sassdoc sass/ --dest docs/SassDoc/ --verbose --config configs/.sassdocrc
+gulp sassdoc
 ```
 
 *Note*: `a11y.css` has its own SassDoc theme: [sassdoc-theme-alix](https://github.com/ffoodd/sassdoc-theme-alix).
 
-# Build Hologram
+# Hologram
 
-This one is easy. Using command line, just `cd` to `a11y.css` then run `hologram -c configs/hologram_config.yml`.
-Et voilà !
-
-To learn more about Hologram, take a look at [their GitHub repository](https://github.com/trulia/hologram).
+```
+gulp hologram
+```
