@@ -1,6 +1,6 @@
 # English
 
-* [Home](/)
+* [Home](https://github.com/ffoodd/a11y.css/wiki)
 * [Usage](Usage)
 * [Edge cases and known issues](Edge-cases-and-known-issues)
 * [Customise](Customise)
