@@ -2,7 +2,7 @@ Il est possible de se servir dʼ`a11y.css` de diverses manières.
 
 ## _Bookmarklet_
 
-Vous pouvez utiliser facilement la dernière version à jour en ajoutant ce *bookmarklet* à vos favoris :
+Vous pouvez utiliser facilement la dernière version à jour en ajoutant ce *bookmarklet* à vos favoris&nbsp;:
 
 ```
 javascript:(function(){a11ycss=document.createElement('LINK');a11ycss.href='https://rawgit.com/ffoodd/a11y.css/master/a11y.css';a11ycss.rel='stylesheet';a11ycss.media='all';document.body.appendChild(a11ycss);})();
