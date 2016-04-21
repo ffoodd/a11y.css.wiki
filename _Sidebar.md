@@ -15,7 +15,7 @@
 * [Utilisation](Utilisation)
 * [Cas particuliers et problèmes connus](Cas-particuliers-et-problèmes-connus)
 * [Personnalisation](Personnalisation)
-* [Asset pipeline (Gulp)](Asset-pipeline-(Gulp))
+* [Gestion des assets (Gulp)](Gestion-des-assets-(Gulp))
 * [Mise à jour des docs](Mise-à-jour-des-docs)
 * [Traduire a11y.css](Traduire-a11y.css)
 * [Crédits et remerciements](Crédits-et-remerciements)
