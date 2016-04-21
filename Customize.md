@@ -1,6 +1,6 @@
-## Building leveled file
+## Setting minimum level notice
 
-You are now able to customize the file output by targeting a severity threshold. You just have to customize the single parameter in `set-minimum-level(..)` mixin. Levels are cumulative, and reflect theme’s names:
+You are now able to customise the file output by targeting a severity threshold. You just have to customize the single parameter in `set-minimum-level(..)` Sass mixin. Levels are cumulative, and reflect theme’s names:
 
 * `error`: only errors;
 * `warning`: warnings and errors;
@@ -11,7 +11,7 @@ We are assuming that looking for advices means that you care about obsoletes, wa
 
 Credits to [@HugoGiraudel](https://twitter.com/HugoGiraudel) in [#69](https://github.com/ffoodd/a11y.css/issues/69).
 
-## Disabling tests
+## Disabling individual tests
 
 It is possible to disable some specific tests if you build your own `a11y.css` file with the `disable-tests(..)` mixin.
 
