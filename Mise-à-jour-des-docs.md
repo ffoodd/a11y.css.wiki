@@ -8,9 +8,9 @@ bundle install
 Puis : 
 
 ```
-gulp docs
+npm run docs
 ```
 
-Cela va générer les documentations *via* [SassDoc](http://sassdoc.com) et [Hologram](https://github.com/trulia/hologram).
+Cela va générer la documentation *via* [SassDoc](http://sassdoc.com) et [Hologram](https://github.com/trulia/hologram), puis la déployer sur GitHub Pages.
 
 *Note*: `a11y.css` a son propre thème SassDoc : [sassdoc-theme-alix](https://github.com/ffoodd/sassdoc-theme-alix).
