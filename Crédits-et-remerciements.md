@@ -15,7 +15,9 @@ De nombreuses références m’ont inspiré et aidé pour élaborer cette feuill
 * Mémento « Sites web — Les bonnes pratiques »
 * « Intégration Web, les bonnes pratiques », pages 335/336
 
-Je tiens à signaler que l’idée n’est ni neuve, ni de moi (la proposition d’Eric Meyer date de 2007, et l’article de Marco Battilana de Juillet 2006 !). J’ai simplement pensé qu’il était possible d’aller beaucoup plus loin, alors je l’ai fait. Je vous invite à lire [mon article](http://www.ffoodd.fr/a11y-cssun-credo/) pour en apprendre plus sur la genèse de ce projet.
+Je tiens à signaler que l’idéee n’est ni neuve, ni de moi : [Eric Meyer l’a proposée le 21 juillet 2000](http://archive.oreilly.com/pub/a/network/2000/07/21/magazine/css_tool.html). Oui oui, *2000*. Et Jim Wilkinson en a réalisé une implémentation incroyable, qu’il a [annoncée le 19 décembre 2002](http://archivist.incutio.com/viewlist/css-discuss/18423). Son [diagnose.css](http://www.syntacticweb.co.uk/cssd/diagnose.css) est encore en ligne, et c’est incroyablement proche de ce que j’ai réalisé sur `a11y.css` (regardez les compteurs et `html:after`, par exemple).
+
+J’ai simplement pensé qu’il était possible d’aller beaucoup plus loin, alors je l’ai fait. Je vous invite à lire [mon article](http://www.ffoodd.fr/a11y-cssun-credo/) pour en apprendre plus sur la genèse de ce projet.
 
 ## Contributeurs
 
