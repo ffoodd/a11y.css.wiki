@@ -15,7 +15,9 @@ Many references helped me in the making of this stylesheet:
 * Mémento « Sites web — Les bonnes pratiques »
 * « Intégration Web, les bonnes pratiques », pages 335/336
 
-Although let’s keep in mind the idea has nothing new (there is an article from Marco Battilana from 2006, and a proposal by Eric Meyer himself from 2007). I only tried to push things further. I suggest you read [my article](http://www.ffoodd.fr/a11y-cssun-credo/) (in French) to learn more about the project.
+Although let’s keep in mind the idea has nothing new: [Eric Meyer proposed it 07/21/2000](http://archive.oreilly.com/pub/a/network/2000/07/21/magazine/css_tool.html). Yup, 2000. And an awesome implementation had been done by Jim Wilkinson, who [announced it on 12/19/2002](http://archivist.incutio.com/viewlist/css-discuss/18423). His [diagnose.css](http://www.syntacticweb.co.uk/cssd/diagnose.css) is still online, and it's incredibly close to what I did myself (notice counters and `html:after`, for example).
+
+I only tried to push things further. I suggest you read [my article](http://www.ffoodd.fr/a11y-cssun-credo/) (in French) to learn more about the project.
 
 ## Contributors
 
