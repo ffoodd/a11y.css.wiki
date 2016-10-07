@@ -40,5 +40,6 @@ Et ils ont pris le temps d’ouvrir des issues :
 * [@olivares](https://twitter.com/olivares)
 * [@vibby](https://twitter.com/vibby0)
 * [@accesbilis](https://twitter.com/accesbilis)
+* [@arkhi](https://github.com/arkhi)
 
 Merci à tous !
