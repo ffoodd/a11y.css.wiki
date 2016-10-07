@@ -38,6 +38,7 @@ And they took time to open a few issues:
 * [@olivares](https://twitter.com/olivares)
 * [@vibby](https://twitter.com/vibby0)
 * [@accesbilis](https://twitter.com/accesbilis)
+* [@arkhi](https://github.com/arkhi)
 
 Thank you all!
 
