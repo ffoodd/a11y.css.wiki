@@ -12,6 +12,7 @@ Many references helped me in the making of this stylesheet:
 * [http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html)
 * [https://github.com/Heydon/REVENGE.CSS](https://github.com/Heydon/REVENGE.CSS)
 * [https://code.google.com/p/qa-style-sheet/](https://code.google.com/p/qa-style-sheet/)
+* [http://www.nealgrosskopf.com/tech/thread.php?pid=17](http://www.nealgrosskopf.com/tech/thread.php?pid=17)
 * Mémento « Sites web — Les bonnes pratiques »
 * « Intégration Web, les bonnes pratiques », pages 335/336
 
