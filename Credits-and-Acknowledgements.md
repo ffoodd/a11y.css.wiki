@@ -26,6 +26,7 @@ They helped a lot:
 * [@HugoGiraudel](https://twitter.com/HugoGiraudel)
 * [@7studio](https://twitter.com/7studio)
 * [@Heydon](https://twitter.com/heydonworks)
+* [@Llune](https://twitter.com/llu_ne)
 * [@kloh-fr](https://twitter.com/klohFR)
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
