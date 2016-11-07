@@ -27,6 +27,7 @@ Ils ont beaucoup aidé :
 * [@HugoGiraudel](https://twitter.com/HugoGiraudel)
 * [@7studio](https://twitter.com/7studio)
 * [@Heydon](https://twitter.com/heydonworks)
+* [@Llune](https://twitter.com/llu_ne)
 * [@nico3333fr](https://twitter.com/Nico3333fr)
 * [@kloh-fr](https://twitter.com/klohFR)
 * [@GaetanBt](https://twitter.com/GaetanBt)
