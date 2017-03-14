@@ -1,5 +1,11 @@
 Il est possible de se servir dʼ`a11y.css` de diverses manières.
 
+## Extension Chrome
+
+Grâce à @ireade, il existe [une extension Chrome disponible sur le WebStore](https://chrome.google.com/webstore/detail/alix-for-chrome/aepmadgjacfjcneccddiccnkbpimobge).
+
+*Note* : cette extension peut ne pas charger la dernière version d'a11y.css, car elle l'encapsule pour son propre usage. 
+
 ## _Bookmarklet_
 
 Vous pouvez utiliser facilement la dernière version à jour en ajoutant ce *bookmarklet* à vos favoris&nbsp;:
