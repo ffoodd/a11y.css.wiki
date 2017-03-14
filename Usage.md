@@ -1,5 +1,11 @@
 You can use `a11y.css` in multiple ways.
 
+## Chrome extension
+
+Thanks to @ireade, there's [a Chrome Extension available in the Chrome WebStore](https://chrome.google.com/webstore/detail/alix-for-chrome/aepmadgjacfjcneccddiccnkbpimobge).
+
+*Note*: this extension may not call the latest a11y.css's version since it encapsulates it. 
+
 ## Bookmarklet
 
 You can easily use the latest version of this stylesheet by adding this *bookmarklet* to your bookmarks:
