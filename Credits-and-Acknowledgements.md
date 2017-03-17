@@ -41,6 +41,7 @@ And they took time to open a few issues:
 * [@vibby](https://twitter.com/vibby0)
 * [@accesbilis](https://twitter.com/accesbilis)
 * [@arkhi](https://github.com/arkhi)
+* [@yoshuawuyts](https://github.com/yoshuawuyts)
 
 Thank you all!
 
