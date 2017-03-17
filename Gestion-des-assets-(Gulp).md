@@ -8,7 +8,7 @@ npm install
 Puis : 
 
 ```
-gulp css
+gulp sass
 ```
 
 Ou : 
