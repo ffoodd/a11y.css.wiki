@@ -30,6 +30,7 @@ They helped a lot:
 * [@kloh-fr](https://twitter.com/klohFR)
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
+* [@ireade](https://github.com/ireade)
 
 And they took time to open a few issues:
 
