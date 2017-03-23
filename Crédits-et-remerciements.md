@@ -32,6 +32,7 @@ Ils ont beaucoup aidé :
 * [@kloh-fr](https://twitter.com/klohFR)
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
+* [@ireade](https://github.com/ireade)
 
 Et ils ont pris le temps d’ouvrir des issues :
 
