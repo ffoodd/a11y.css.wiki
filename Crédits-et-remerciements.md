@@ -34,6 +34,7 @@ Ils ont beaucoup aidé :
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
 * [@ireade](https://github.com/ireade)
+* [@pd4d10](https://github.com/pd4d10)
 
 Et ils ont pris le temps d’ouvrir des issues :
 
