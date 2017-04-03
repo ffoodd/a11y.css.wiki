@@ -32,6 +32,7 @@ They helped a lot:
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
 * [@ireade](https://github.com/ireade)
+* [@pd4d10](https://github.com/pd4d10)
 
 And they took time to open a few issues:
 
