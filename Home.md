@@ -8,4 +8,4 @@ When hovering marked elements, a little banner should appear on top of your brow
 
 ## Counters
 
-CSS counters are incremented on each error/advice/warning and results are displayed with `html::after`. Since it is added through CSS, it is basically fake-content which is good since it is no more than visual indication for the developper to see what’s going on. It will appear on the bottom left side of your page. :)
+CSS counters are incremented on each error/advice/warning and results are displayed with `body::after`. Since it is added through CSS, it is basically fake-content which is good since it is no more than visual indication for the developper to see what’s going on. It will appear on the bottom left side of your page. :)
