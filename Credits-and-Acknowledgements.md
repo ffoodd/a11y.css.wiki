@@ -32,7 +32,10 @@ They helped a lot:
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
 * [@ireade](https://github.com/ireade)
-* [@pd4d10](https://github.com/pd4d10)
+
+They translated `a11y.css`' messages:
+* [@pd4d10](https://github.com/pd4d10) for Chinese translation
+* [@bruno-machado](https://github.com/bruno-machado) for Portuguese Brazilian translation
 
 And they took time to open a few issues:
 
