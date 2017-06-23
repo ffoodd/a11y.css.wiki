@@ -34,7 +34,10 @@ Ils ont beaucoup aidé :
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
 * [@ireade](https://github.com/ireade)
-* [@pd4d10](https://github.com/pd4d10)
+
+Ils ont traduit les messages d'`a11y.css` :
+* [@pd4d10](https://github.com/pd4d10) pour la version chinoise
+* [@bruno-machado](https://github.com/bruno-machado) pour la version brésilienne
 
 Et ils ont pris le temps d’ouvrir des issues :
 
