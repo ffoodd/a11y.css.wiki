@@ -36,6 +36,7 @@ They helped a lot:
 They translated `a11y.css`' messages:
 * [@pd4d10](https://github.com/pd4d10) for Chinese translation
 * [@bruno-machado](https://github.com/bruno-machado) for Portuguese Brazilian translation
+* [@Alex-Sokolov](https://github.com/Alex-Sokolov) for Russian translation
 
 And they took time to open a few issues:
 
