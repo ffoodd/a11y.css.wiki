@@ -6,6 +6,7 @@ Many references helped me in the making of this stylesheet:
 * [https://github.com/karlgroves/diagnostic.css](https://github.com/karlgroves/diagnostic.css)
 * [http://www.w3.org/TR/html5/obsolete.html#obsolete](http://www.w3.org/TR/html5/obsolete.html#obsolete)
 * [https://github.com/nternetinspired/debug-css](https://github.com/nternetinspired/debug-css)
+* [https://github.com/imbrianj/debugCSS](https://github.com/imbrianj/debugCSS)
 * [http://meyerweb.com/eric/tools/css/diagnostics/](http://meyerweb.com/eric/tools/css/diagnostics/)
 * [http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html)
 * [https://github.com/Heydon/REVENGE.CSS](https://github.com/Heydon/REVENGE.CSS)
