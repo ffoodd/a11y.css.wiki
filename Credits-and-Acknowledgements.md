@@ -48,6 +48,7 @@ And they took time to open a few issues:
 * [@accesbilis](https://twitter.com/accesbilis)
 * [@arkhi](https://github.com/arkhi)
 * [@yoshuawuyts](https://github.com/yoshuawuyts)
+* [@Cedric-ruiu](https://github.com/cedric-ruiu)
 
 Thank you all!
 
