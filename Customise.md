@@ -25,6 +25,8 @@ You can find the exact key names in JSON files in the `locales/` folder.
 
 Credits to [@HugoGiraudel](https://twitter.com/HugoGiraudel) in [#69](https://github.com/ffoodd/a11y.css/issues/113).
 
+*Note*: I'd recommend to use this mixin at the end of the `_all.scss` file. This way, disabled tests will disappear from every generated CSS.
+
 
 ## Customising colors
 
