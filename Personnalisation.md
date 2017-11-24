@@ -25,6 +25,9 @@ Vous pouvez trouver le nom exact des clés dans les fichiers JSON du dossier `lo
 
 Merci à [@HugoGiraudel](https://twitter.com/HugoGiraudel) dans l’issue [#69](https://github.com/ffoodd/a11y.css/issues/113).
 
+
+**Note** : Je recommende d'appliquer ce _mixin_ à la fin du fichier `_all.scss`. De cette manière, les tests désactivés seront exclus de tous les CSS générés.
+
 ## Personnalisation des couleurs
 
 Concrètement, les éléments en erreur, en alerte, obsolètes ou pouvant être améliorés seront cernés d’un contour de quatre pixels colorés:
