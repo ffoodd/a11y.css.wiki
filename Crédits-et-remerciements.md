@@ -38,6 +38,7 @@ Ils ont traduit les messages d'`a11y.css` :
 * [@pd4d10](https://github.com/pd4d10) pour la version chinoise
 * [@bruno-machado](https://github.com/bruno-machado) pour la version brésilienne
 * [@Alex-Sokolov](https://github.com/Alex-Sokolov) pour la version russe
+* [@GeorgeGkas](https://github.com/GeorgeGkas) pour la version grecque
 
 Et ils ont pris le temps d’ouvrir des issues :
 
