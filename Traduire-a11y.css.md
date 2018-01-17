@@ -8,6 +8,19 @@
 
 4. Copiez [`sass/a11y-en.scss`](https://github.com/ffoodd/a11y.css/blob/master/sass/a11y-en.scss), renommez-le en `a11y-<your-language>.scss` et modifiez le premier import pour obtenir `@import 'locales/<your-language>';`;
 
-5. Lancez `gulp sass` pour générer le nouveau fichier CSS.
+5. Réitérez l'étape 4 avec:
+  * `a11y-<your-language>_error.scss`;
+  * `a11y-<your-language>_warning.scss`;
+  * `a11y-<your-language>_obsolete.scss`;
+
+6. Puis lancez `gulp sass` afin de générer les nouveaux fichiers CSS.
+
+Le diff de votre PR devrait:
+* ajouter `/locales/<your-language>.json`;
+* ajouter `/sass/locales/_<your-language>.scss`;
+* modifier `/tasks/helpers/options.js`;
+* ajouter 4 fichiers SCSS dans `/sass/`;
+* ajouter 4 fichiers CSS dans `/CSS/`.
+
 
 Et voilà !
