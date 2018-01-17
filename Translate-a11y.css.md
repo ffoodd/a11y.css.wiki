@@ -8,7 +8,19 @@
 
 4. Copy [`sass/a11y-en.scss`](https://github.com/ffoodd/a11y.css/blob/master/sass/a11y-en.scss), rename it `a11y-<your-language>.scss` and change the first import statement to `@import 'locales/<your-language>';`;
 
-5. Finally run `gulp sass` to generate the new CSS file.
+5. Repeat step 4 with:
+  * `a11y-<your-language>_error.scss`;
+  * `a11y-<your-language>_warning.scss`;
+  * `a11y-<your-language>_obsolete.scss`;
+
+6. Finally run `gulp sass` to generate new CSS files.
+
+Your PR diff should:
+* add `/locales/<your-language>.json`;
+* add `/sass/locales/_<your-language>.scss`;
+* modify `/tasks/helpers/options.js`;
+* add 4 SCSS files in `/sass/`;
+* add 4 CSS files in `/CSS/`.
 
 Done!
 
