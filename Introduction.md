@@ -2,10 +2,19 @@ L’objectif de ce fichier CSS est d’alerter l’intégrateur sur les erreurs 
 
 Lorsque la feuille de styles est actionnée, un message apparaitra à côté de chaque élément incriminé pour signaler ce qu'il se passe.
 
-*Il ne peut pas se substituer à un outil complet tel que [OpQuast Reporting](http://reporting.opquast.com/fr/), [Tanaguru](http://www.tanaguru.com/fr/) ou [Tenon](http://tenon.io/) : il doit uniquement servir à obtenir un aperçu des faiblesses d’une page. Chaque critère technique a un alter-ego pour interroger et vérifier la pertinence de la technique employée et du contenu servi à l’utilisateur : c’est alors à vous de faire ces tests, via un contrôle manuel.*
+***
 
-*Note: les bonnes pratiques `CSS` n’ont pas cours dans ce fichier puisque certains sélecteurs sont tout simplement immondes. Mais ce fichier n’est pas voué à être chargé sur d’autres machines que celles des intégrateurs en quête de qualité, comme moi :D.*
+**Note** : a11y.css encourage l’utilisation de HTML5. Si vous utilisez une syntaxe plus ancienne, certains messages peuvent apparaître malgré le fait que votre code est valide d’après le `<doctype>` que vous avez déclaré. Vous pouvez ouvrir une issue et nous discuterons de comment améliorer les sélecteurs pour autoriser des usages moins récents.
+
+***
+
+*Il ne peut pas se substituer à un outil complet tel que [aXe](https://www.deque.com/products/axe/), [OpQuast Reporting](http://reporting.opquast.com/fr/), [Tanaguru](http://www.tanaguru.com/fr/) ou [Tenon](http://tenon.io/) : il doit uniquement servir à obtenir un aperçu des faiblesses d’une page. Chaque critère technique a un alter-ego pour interroger et vérifier la pertinence de la technique employée et du contenu servi à l’utilisateur : c’est alors à vous de faire ces tests, via un contrôle manuel.*
+
+***
+
+**Note** : les bonnes pratiques `CSS` n’ont pas cours dans ce fichier puisque certains sélecteurs sont tout simplement immondes. Mais ce fichier n’est pas voué à être chargé sur d’autres machines que celles des intégrateurs en quête de qualité, comme moi :D.
 
 ## Compteurs
 
 Des compteurs CSS sont incrémentés par chaque erreur, et les résultats sont affichés dans le `body::after`. C’est donc du faux-contenu, son intérêt est purement visuel afin de simplement indiquer au développeur l’étendue du chantier qui l’attend. Vous le verrez directement en bas à gauche de votre page. :)
+
