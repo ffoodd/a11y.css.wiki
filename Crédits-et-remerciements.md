@@ -39,7 +39,7 @@ Ils ont traduit les messages d'`a11y.css` :
 * [@bruno-machado](https://github.com/bruno-machado) pour la version brésilienne
 * [@Alex-Sokolov](https://github.com/Alex-Sokolov) pour la version russe
 * [@GeorgeGkas](https://github.com/GeorgeGkas) pour la version grecque
-
+* [@Mona1988](https://github.com/Mona1988) pour la version arabe
 Et ils ont pris le temps d’ouvrir des issues :
 
 * [@goetsu](https://twitter.com/goetsu)
