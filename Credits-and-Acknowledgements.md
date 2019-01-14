@@ -51,6 +51,7 @@ And they took time to open a few issues:
 * [@arkhi](https://github.com/arkhi)
 * [@yoshuawuyts](https://github.com/yoshuawuyts)
 * [@Cedric-ruiu](https://github.com/cedric-ruiu)
+* [@sunnywalker](https://github.com/sunnywalker)
 
 Thank you all!
 
