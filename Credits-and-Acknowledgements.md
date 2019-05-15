@@ -23,6 +23,7 @@ I only tried to push things further. I suggest you read [my article](http://www.
 ## Contributors
 
 They helped a lot:
+
 * [@HugoGiraudel](https://twitter.com/HugoGiraudel)
 * [@7studio](https://twitter.com/7studio)
 * [@Heydon](https://twitter.com/heydonworks)
@@ -31,8 +32,11 @@ They helped a lot:
 * [@GaetanBt](https://twitter.com/GaetanBt)
 * [@a5e](https://github.com/a5e)
 * [@ireade](https://github.com/ireade)
+* [@notabene](https://github.com/notabene)
+* [@Lausselloic](https://github.com/Lausselloic)
 
 They translated `a11y.css`' messages:
+
 * [@pd4d10](https://github.com/pd4d10) for Chinese translation
 * [@bruno-machado](https://github.com/bruno-machado) for Portuguese Brazilian translation
 * [@Alex-Sokolov](https://github.com/Alex-Sokolov) for Russian translation
