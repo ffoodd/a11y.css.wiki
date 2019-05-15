@@ -1,12 +1,12 @@
 C’est simple !
 
 ```bash
-// Récupération des dépendances
+# Récupération des dépendances
 bundle install
 npm install
-// Génération de la doc en local
+# Génération de la doc en local
 npm run gulp docs
-// Génération de la doc et déploiement
+# Génération de la doc et déploiement
 npm run docs
 ```
 
