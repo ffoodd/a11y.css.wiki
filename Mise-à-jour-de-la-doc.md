@@ -1,13 +1,12 @@
-Installation des dépendances :
+C’est simple !
 
 ```
-npm install
+// Récupération des dépendances
 bundle install
-```
-
-Puis : 
-
-```
+npm install
+// Génération de la doc en local
+npm run gulp docs
+// Génération de la doc et déploiement
 npm run docs
 ```
 
