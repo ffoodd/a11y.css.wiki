@@ -1,10 +1,21 @@
 Il est possible de se servir dʼ`a11y.css` de diverses manières.
 
-## Extension Chrome
+## Extension Firefox et Chrome
 
-Grâce à @ireade, il existe [une extension Chrome disponible sur le WebStore](https://chrome.google.com/webstore/detail/alix-for-chrome/aepmadgjacfjcneccddiccnkbpimobge).
+Grâce à @notabene, une superbe extension navigateur est disponible pour [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=fr) et [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/).
 
-*Note* : cette extension peut ne pas charger la dernière version d'a11y.css, car elle l'encapsule pour son propre usage. 
+L’extension propose quelques fonctionnalités supplémentaires, pas (encore) incluses dans la CSS principale :
+
+* forcer l’affichage du focus ;
+* afficher les attributs de langue ;
+* vérifier les alternatives des images en les affichant ;
+* augmenter les espacements du texte.
+
+En tant qu’extension navigateur, elle permet aussi :
+
+* d’afficher ou masquer le CSS, avec la sélection du niveau minimum à la volée,
+* de se souvenir des réglages pour chaque onglet,
+* de bénéficier des mises à jour en arrière-plan.
 
 ## _Bookmarklet_
 
@@ -17,6 +28,8 @@ javascript:(function(){a11ycss=document.createElement('LINK');a11ycss.href='http
 Vous pouvez également l’ajouter en allant sur [la page dédiée](http://ffoodd.github.io/a11y.css/) et en glissant le bouton rouge intitulé « a11y.css » vers votre barre de favoris.
 
 Pratique, n’est-ce pas ?
+
+Cependant une fois le _bookmarklet_ lancé, vous devrez rafraîchir la page pour masquer la CSS.
 
 ### Le cas des CSP
 
@@ -33,17 +46,12 @@ Et ça devrait aller ! Si vous souhaitez en apprendre plus sur les divers _bugs_
 ## Fichier CSS
 
 Vous trouverez les fichiers CSS statiques dans le dossier `/css`.
-Ces fichiers sont disponibles en Français et en Anglais, en version complète ou nivelée.
+Ces fichiers sont disponibles en Français, Anglais, Chinois, Grec, Russe, Portugais et Arabe — en version complète ou nivelée.
 Vous pouvez simplement les récupérer et les ajouter à vos outils de développements statiques, comme n’importe quel fichier CSS.
-
-## npm
 
 ```
 npm install a11y.css
 ```
 
-## Bower
+Ou Yarn, ou Bower si vous êtes en 2009.
 
-```
-bower install a11y.css
-```
