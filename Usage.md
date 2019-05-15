@@ -1,10 +1,22 @@
 You can use `a11y.css` in multiple ways.
 
-## Chrome extension
+## Add-on for Firefox and Chrome
 
-Thanks to @ireade, there's [a Chrome Extension available in the Chrome WebStore](https://chrome.google.com/webstore/detail/alix-for-chrome/aepmadgjacfjcneccddiccnkbpimobge).
+Thanks to @notabene, a webextension is available for both [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=fr) and [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/).
 
-*Note*: this extension may not call the latest a11y.css's version since it encapsulates it. 
+It provides some nice features not included in the main CSS file (for now), such as:
+
+* force focus visibility;
+* show lang attributes;
+* check images' alternatives by displaying them;
+* increase text spacings.
+
+As a WebExtension, it also enables to:
+
+* toggle CSS and change level on the fly,
+* remember settings for each tab,
+* automatically update in the background.
+
 
 ## Bookmarklet
 
@@ -15,6 +27,8 @@ javascript:(function(){a11ycss=document.createElement('LINK');a11ycss.href='http
 ```
 
 You can also generate your own bookmarklet (choosing language and minimum level) on [the dedicated page](http://ffoodd.github.io/a11y.css/) then directly drag it to your bookmarks. Isn’t it handy?
+
+However, you'll need to refresh your page to get rid off this CSS…
 
 ### A note on CSP
 
@@ -34,17 +48,11 @@ issue [#201](https://github.com/ffoodd/a11y.css/issues/201) opened and documente
 ## CSS file
 
 You will find static CSS files in the `/css` folder.
-CSS files are available in French and English, and leveled or full.
+CSS files are available in French, English, Greek, Arabic, Portugese, Russian and Chinese — and leveled or full.
 You can simply download it and add it to your usual stack, just like any CSS.
 
-## npm
 
 ```
 npm install a11y.css
 ```
-
-##  Bower
-
-```
-bower install a11y.css
-```
+Or Yarn, or Bower if you're stuck in 2009.
