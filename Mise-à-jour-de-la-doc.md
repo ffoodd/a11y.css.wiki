@@ -1,6 +1,6 @@
 C’est simple !
 
-```bash
+```sh
 # Récupération des dépendances
 bundle install
 npm install
