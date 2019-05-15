@@ -4,11 +4,7 @@ When activating the stylesheet, a tip should appear beside each incriminated ele
 
 ***
 
-**Note**: a11y.css encourages HTML5 usage. If you're using older syntax, some messages might show up despite the fact that your markup is valid with your `<doctype>`. You can open an issue, we'll see if we can improve selectors to allow older usages.
-
-***
-
-*This file is not a replacement to a complete tool such as [aXe](https://www.deque.com/products/axe/), [OpQuast Reporting](http://reporting.opquast.com/), [Tanaguru](http://www.tanaguru.com/en/) or [Tenon](http://tenon.io/). It only intends to show possible weaknesses. You should obviously do some manual check by hand to know whether the code should or should not be fixed.*
+*This file is not a replacement to a complete tool such as [aXe](https://www.deque.com/products/axe/), [Tanaguru](http://www.tanaguru.com/en/) or [Tenon](http://tenon.io/). It only intends to show possible weaknesses. You should obviously do some manual check by hand to know whether the code should or should not be fixed.*
 
 ***
 
