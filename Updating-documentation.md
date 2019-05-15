@@ -1,6 +1,6 @@
 Easy!
 
-```
+```sh
 # Install dependencies
 bundle install
 npm install
