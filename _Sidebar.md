@@ -5,7 +5,7 @@
   * [Projects using a11y.css](Projects-using-a11y.css)
 * [Edge cases and known issues](Edge-cases-and-known-issues)
 * [Customise](Customise)
-* [Asset pipeline (Gulp)](Asset-pipeline-(Gulp))
+* [Develop](Develop)
 * [Documentation](Documentation)
 * [Translations](Translations)
 * [Credits and Acknowledgements](Credits-and-Acknowledgements)
