@@ -18,6 +18,6 @@
 * [Cas particuliers et problèmes connus](Cas-particuliers-et-problèmes-connus)
 * [Personnalisation](Personnalisation)
 * [Gestion des assets (Gulp)](Gestion-des-assets-(Gulp))
-* [Documnetation](Documentation)
+* [Documentation](Documentations)
 * [Traductions](Traductions)
 * [Crédits et remerciements](Crédits-et-remerciements)
