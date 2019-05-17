@@ -1,6 +1,6 @@
 C’est plutôt simple !
 
-##Récupération des dépendances
+## Récupération des dépendances
 
 ```sh
 # Récupération des dépendances
@@ -8,14 +8,14 @@ bundle install
 npm install
 ```
 
-##Compilation
+## Compilation
 
 ```sh
 # Compiler le SCSS
 npm run gulp
 ```
 
-##Vérification
+## Vérification
 
 ```sh
 # Linter le SCSS
