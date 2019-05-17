@@ -17,7 +17,7 @@
   * [Projets utilisant a11y.css](Projets-utilisant-a11y.css)
 * [Cas particuliers et problèmes connus](Cas-particuliers-et-problèmes-connus)
 * [Personnalisation](Personnalisation)
-* [Gestion des assets (Gulp)](Gestion-des-assets-(Gulp))
+* [Développement](Developpement)
 * [Documentation](Documentations)
 * [Traductions](Traductions)
 * [Crédits et remerciements](Crédits-et-remerciements)
