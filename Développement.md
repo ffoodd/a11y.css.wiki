@@ -1,5 +1,3 @@
-C’est plutôt simple !
-
 ## Récupération des dépendances
 
 ```sh
