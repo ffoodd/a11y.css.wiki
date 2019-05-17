@@ -7,7 +7,7 @@
 * [Customise](Customise)
 * [Asset pipeline (Gulp)](Asset-pipeline-(Gulp))
 * [Documentation](Documentation)
-* [Translatinos](Translations)
+* [Translations](Translations)
 * [Credits and Acknowledgements](Credits-and-Acknowledgements)
 
 # French
