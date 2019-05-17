@@ -5,7 +5,7 @@
   * [Customise](Customise)
   * [Projects using a11y.css](Projects-using-a11y.css)
   * [Edge cases and known issues](Edge-cases-and-known-issues)
-* [Contributing](Contributing)
+* Contributing
   * [Develop](Develop)
   * [Documentation](Documentation)
   * [Translate](Translations)
@@ -18,7 +18,7 @@
   * [Personnalisation](Personnalisation)
   * [Projets utilisant a11y.css](Projets-utilisant-a11y.css)
   * [Cas particuliers et problèmes connus](Cas-particuliers-et-problèmes-connus)
-* [Contribution](Contribution)
+* Contribution
   * [Développement](Développement)
   * [Documentation](Documentations)
   * [Traductions](Traductions)
