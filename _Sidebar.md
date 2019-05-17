@@ -6,8 +6,8 @@
 * [Edge cases and known issues](Edge-cases-and-known-issues)
 * [Customise](Customise)
 * [Asset pipeline (Gulp)](Asset-pipeline-(Gulp))
-* [Updating documentation](Updating-documentation)
-* [Translate a11y.css](Translate-a11y.css)
+* [Documentation](Documentation)
+* [Translatinos](Translations)
 * [Credits and Acknowledgements](Credits-and-Acknowledgements)
 
 # French
@@ -18,6 +18,6 @@
 * [Cas particuliers et problèmes connus](Cas-particuliers-et-problèmes-connus)
 * [Personnalisation](Personnalisation)
 * [Gestion des assets (Gulp)](Gestion-des-assets-(Gulp))
-* [Mise à jour des docs](Mise-à-jour-des-docs)
-* [Traduire a11y.css](Traduire-a11y.css)
+* [Documnetation](Documentation)
+* [Traductions](Traductions)
 * [Crédits et remerciements](Crédits-et-remerciements)
