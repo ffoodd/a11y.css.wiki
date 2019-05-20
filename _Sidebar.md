@@ -11,6 +11,7 @@
   * [Translate](Translations)
 * [WebExtension](WebExtension)
   * [Localization](Localization)
+  * [Develop](Develop-WebExtension)
   * [Testing locally](Testing-locally)
 * [Credits and Acknowledgements](Credits-and-Acknowledgements)
 
@@ -25,4 +26,8 @@
   * [Développement](Développement)
   * [Documentation](Documentations)
   * [Traductions](Traductions)
+* [Extension navigateur](Extension-navigateur)
+  * [Traduction](Traduction-WebExtension)
+  * [Développement](Développement-WebExtension)
+  * [Tester en local](Tester-en-local)
 * [Crédits et remerciements](Crédits-et-remerciements)
