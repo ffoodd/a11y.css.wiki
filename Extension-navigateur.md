@@ -1,0 +1,11 @@
+Le _boorkmarklet_ d’a11y.css est désormais porté en extension navigateur, car :
+
+* Les politiques CORS empêchent le bon fonctionnement des _bookmarklets_ de plus en plus souvent,
+* Une extension permet de gérer du comportement à l’aide de scripts — par exemple l’état actif ou non d’un outil..
+
+L’extension navigateur est disponible pour Firefox et Chrome, en français, anglais et grec pour le moment.
+
+## Crédits
+
+* Développeur principal : @notabene
+* Basé sur le travail de @ffoodd (créateur d’a11y.css) et de @ireade (la première à avoir porté a11y.css en extension navigateur).
