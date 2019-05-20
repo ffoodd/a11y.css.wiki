@@ -10,6 +10,8 @@
   * [Documentation](Documentation)
   * [Translate](Translations)
 * [WebExtension](WebExtension)
+  * [Localization](Localization)
+  * [Testing locally](Testing-locally)
 * [Credits and Acknowledgements](Credits-and-Acknowledgements)
 
 # French
