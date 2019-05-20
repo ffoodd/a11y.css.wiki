@@ -1,0 +1,11 @@
+This is a port to WebExtension of the a11y.css bookmarklet, because:
+
+* CORS security prevent from running bookmarklets more and more often,
+* WebExtension means easier scripting capabilities (e.g. on/off on a set of tests).
+
+WebExtension is available for both Firefox and Chrome, and is translated in English, French and Greek at the time of writing.
+
+## Credits
+
+* Main developer: @notabene
+* Based on work by @ffoodd (a11y.css creator) and @ireade (first porting to an extension)
