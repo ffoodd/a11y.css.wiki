@@ -9,6 +9,7 @@
   * [Develop](Develop)
   * [Documentation](Documentation)
   * [Translate](Translations)
+* [WebExtension](WebExtension)
 * [Credits and Acknowledgements](Credits-and-Acknowledgements)
 
 # French
