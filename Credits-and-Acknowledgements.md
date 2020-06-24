@@ -16,7 +16,7 @@ Many references helped me in the making of this stylesheet:
 * « Intégration Web, les bonnes pratiques », pages 335/336
 * [https://bitsofco.de/linting-html-using-css/](https://bitsofco.de/linting-html-using-css/)
 
-Although let’s keep in mind the idea has nothing new: [Eric Meyer proposed it 07/21/2000](http://archive.oreilly.com/pub/a/network/2000/07/21/magazine/css_tool.html). Yup, 2000. And an awesome implementation had been done by Jim Wilkinson, who [announced it on 12/19/2002](http://archivist.incutio.com/viewlist/css-discuss/18423). His [diagnose.css](http://www.syntacticweb.co.uk/cssd/diagnose.css) is still online, and it's incredibly close to what I did myself (notice counters and `html:after`, for example).
+Although let’s keep in mind the idea has nothing new: [Eric Meyer proposed it 07/21/2000](https://web.archive.org/web/20180226042018/http://archive.oreilly.com/pub/a/network/2000/07/21/magazine/css_tool.html). Yup, 2000. And an awesome implementation had been done by Jim Wilkinson, who [announced it on 12/19/2002](http://archivist.incutio.com/viewlist/css-discuss/18423). His [diagnose.css](http://www.syntacticweb.co.uk/cssd/diagnose.css) is still online, and it's incredibly close to what I did myself (notice counters and `html:after`, for example).
 
 I only tried to push things further. I suggest you read [my article](http://www.ffoodd.fr/a11y-cssun-credo/) (in French) to learn more about the project.
 
