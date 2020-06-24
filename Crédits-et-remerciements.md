@@ -16,7 +16,7 @@ De nombreuses références m’ont inspiré et aidé pour élaborer cette feuill
 * « Intégration Web, les bonnes pratiques », pages 335/336
 * [https://bitsofco.de/linting-html-using-css/](https://bitsofco.de/linting-html-using-css/)
 
-Je tiens à signaler que l’idée n’est ni neuve, ni de moi : [Eric Meyer l’a proposée le 21 juillet 2000](http://archive.oreilly.com/pub/a/network/2000/07/21/magazine/css_tool.html). Oui oui, *2000*. Et Jim Wilkinson en a réalisé une implémentation incroyable, qu’il a [annoncée le 19 décembre 2002](http://archivist.incutio.com/viewlist/css-discuss/18423). Son [diagnose.css](http://www.syntacticweb.co.uk/cssd/diagnose.css) est encore en ligne, et c’est incroyablement proche de ce que j’ai réalisé sur `a11y.css` (regardez les compteurs et `html:after`, par exemple).
+Je tiens à signaler que l’idée n’est ni neuve, ni de moi : [Eric Meyer l’a proposée le 21 juillet 2000](https://web.archive.org/web/20180226042018/http://archive.oreilly.com/pub/a/network/2000/07/21/magazine/css_tool.html). Oui oui, *2000*. Et Jim Wilkinson en a réalisé une implémentation incroyable, qu’il a [annoncée le 19 décembre 2002](http://archivist.incutio.com/viewlist/css-discuss/18423). Son [diagnose.css](http://www.syntacticweb.co.uk/cssd/diagnose.css) est encore en ligne, et c’est incroyablement proche de ce que j’ai réalisé sur `a11y.css` (regardez les compteurs et `html:after`, par exemple).
 
 J’ai simplement pensé qu’il était possible d’aller beaucoup plus loin, alors je l’ai fait. Je vous invite à lire [mon article](http://www.ffoodd.fr/a11y-cssun-credo/) pour en apprendre plus sur la genèse de ce projet.
 
