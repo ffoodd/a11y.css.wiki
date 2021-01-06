@@ -43,6 +43,7 @@ Ils ont traduit les messages d'`a11y.css` :
 * [@Alex-Sokolov](https://github.com/Alex-Sokolov) pour la version russe
 * [@GeorgeGkas](https://github.com/GeorgeGkas) pour la version grecque
 * [@Mona1988](https://github.com/Mona1988) pour la version arabe
+* [@Dionakra](https://github.com/Dionakra) pour la version espagnole
 
 Et ils ont pris le temps d’ouvrir des issues :
 
