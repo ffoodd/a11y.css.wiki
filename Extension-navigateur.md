@@ -8,5 +8,5 @@ L’extension navigateur est disponible pour Firefox et Chrome, en français, an
 
 ## Crédits
 
-* Développeur principal : @notabene
-* Basé sur le travail de @ffoodd (créateur d’a11y.css) et de @ireade (la première à avoir porté a11y.css en extension navigateur).
+* Développeur principal : [@notabene](https://github.com/notabene)
+* Basé sur le travail de @ffoodd (créateur d’a11y.css) et de [@ireade](https://github.com/ireade) (la première à avoir porté a11y.css en extension navigateur).
