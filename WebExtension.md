@@ -8,5 +8,5 @@ WebExtension is available for both Firefox and Chrome, and is translated in Engl
 
 ## Credits
 
-* Main developer: @notabene
-* Based on work by @ffoodd (a11y.css creator) and @ireade (first porting to an extension)
+* Main developer:  [@notabene](https://github.com/notabene]
+* Based on work by @ffoodd (a11y.css creator) and [@ireade](https://github.com/ireade] (first porting to an extension)
