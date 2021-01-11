@@ -34,6 +34,7 @@ They helped a lot:
 * [@ireade](https://github.com/ireade)
 * [@notabene](https://github.com/notabene)
 * [@Lausselloic](https://github.com/Lausselloic)
+* [@Dionakra](https://github.com/Dionakra)
 
 They translated `a11y.css`' messages:
 
@@ -42,7 +43,7 @@ They translated `a11y.css`' messages:
 * [@Alex-Sokolov](https://github.com/Alex-Sokolov) for Russian translation
 * [@GeorgeGkas](https://github.com/GeorgeGkas) for Greek translation
 * [@Mona1988](https://github.com/Mona1988) for Arabic translation
-* [@Dionakra](https://github.com/Dionakra) for Spanish translation
+* [@Dionakra](https://github.com/Dionakra) (again) for Spanish translation
 
 And they took time to open a few issues:
 
