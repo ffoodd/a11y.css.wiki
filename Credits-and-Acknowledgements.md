@@ -45,7 +45,7 @@ They translated `a11y.css`' messages:
 * [@Mona1988](https://github.com/Mona1988) for Arabic translation
 * [@Dionakra](https://github.com/Dionakra) (again) for Spanish translation
 
-And they took time to open a few issues:
+They took time to open a few issues:
 
 * [@goetsu](https://twitter.com/goetsu)
 * [@Twikito](https://twitter.com/twikito)
@@ -59,5 +59,11 @@ And they took time to open a few issues:
 * [@Cedric-ruiu](https://github.com/cedric-ruiu)
 * [@sunnywalker](https://github.com/sunnywalker)
 
-Thank you all!
+They inspired some tests or tricks:
+* [@matuzo](https://github.com/matuzo) and [@Schepp](https://github.com/Schepp)
+* [@fvsch](https://github.com/fvsch)
+
+There's likely many, many more people to credit here!
+
+**Thank you all!**
 
