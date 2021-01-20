@@ -60,4 +60,10 @@ Et ils ont pris le temps d’ouvrir des issues :
 * [@Cedric-ruiu](https://github.com/cedric-ruiu)
 * [@sunnywalker](https://github.com/sunnywalker)
 
-Merci à tous !
+Ils sont à la source de certains tests ou astuces:
+* [@matuzo](https://github.com/matuzo) et [@Schepp](https://github.com/Schepp)
+* [@fvsch](https://github.com/fvsch)
+
+Il y a vraisemblablement beaucoup plus de monde à citer ici !
+
+**Merci à tous !**
