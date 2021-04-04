@@ -4,7 +4,7 @@ Le _boorkmarklet_ d’a11y.css est désormais porté en extension navigateur, ca
 * Tout comme les CSP,
 * Une extension permet de gérer du comportement à l’aide de scripts — par exemple l’état actif ou non d’un outil..
 
-L’extension navigateur est disponible pour Firefox et Chrome, en français, anglais et grec pour le moment.
+L’extension navigateur est disponible pour Firefox et Chrome, en français, anglais, grec, espagnol et russe pour le moment.
 
 ## Crédits
 
