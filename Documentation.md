@@ -10,4 +10,4 @@ npm start
 
 ```
 
-It will generate the whole documentation using [11ty](https://11ty.dev).
+The whole documentation i generated using [11ty](https://11ty.dev).
