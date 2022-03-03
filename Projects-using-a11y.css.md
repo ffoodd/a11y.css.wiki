@@ -1,4 +1,4 @@
-There's at least two projects using a11y.css:
+There's at least three projects using a11y.css, as far as I know:
 
 - [Summernote's a11y plugin](Summernote) by @DiemenDesign
 - [Alix](https://github.com/ireade/alix) by @ireade
