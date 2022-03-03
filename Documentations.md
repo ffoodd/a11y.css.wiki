@@ -1,15 +1,13 @@
 C’est simple !
 
 ```sh
-# Récupération des dépendances
-bundle install
-npm install
-# Génération de la doc en local
-npm run gulp docs
-# Génération de la doc et déploiement
+# Installation
+npm ci
+# Construire la doc
 npm run docs
+# Surveiller la doc, avec rechargement à chaud
+npm start
+
 ```
 
-Cela va générer la documentation *via* [SassDoc](http://sassdoc.com) et [Hologram](https://github.com/trulia/hologram), puis la déployer sur GitHub Pages.
-
-*Note*: `a11y.css` a son propre thème SassDoc : [sassdoc-theme-alix](https://github.com/ffoodd/sassdoc-theme-alix).
+La documentation est générée grâce à [11ty](https://11ty.dev).
