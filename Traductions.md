@@ -4,7 +4,7 @@
 
 2. Copiez [`sass/a11y-en.scss`](https://github.com/ffoodd/a11y.css/blob/main/sass/a11y-en.scss), renommez-le en `a11y-<your-language>.scss` et modifiez le premier import pour obtenir `@import 'locales/<your-language>';`;
 
-3. Réitérez l'étape 4 avec:
+3. Réitérez l'étape 2 avec:
   * `a11y-<your-language>_error.scss`;
   * `a11y-<your-language>_warning.scss`;
   * `a11y-<your-language>_obsolete.scss`;
