@@ -2,15 +2,12 @@ Easy!
 
 ```sh
 # Install dependencies
-bundle install
-npm install
-# Generate documentation locally
-npm run gulp docs
-# Generate and deploy documentation
+npm ci
+# Build docs
 npm run docs
+# Watch docs, with live reload
+npm start
 
 ```
 
-It will generate the whole documentation *via* both [SassDoc](http://sassdoc.com) and [Hologram](https://github.com/trulia/hologram), then deploy it on GitHub Pages.
-
-*Note*: `a11y.css` has its own SassDoc theme: [sassdoc-theme-alix](https://github.com/ffoodd/sassdoc-theme-alix).
+It will generate the whole documentation using [11ty](https://11ty.dev).
