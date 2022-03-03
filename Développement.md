@@ -1,25 +1,31 @@
-## Récupération des dépendances
+## Installation
 
 ```sh
-# Récupération des dépendances
-bundle install
-npm install
+npm ci
 ```
 
 ## Compilation
 
 ```sh
-# Compiler le SCSS
-npm run gulp
+npm run build
 ```
 
-## Vérification
+## Test
 
 ```sh
-# Linter le SCSS
-npm run gulp scss-lint
-# Linter le CSS
-npm run gulp css-lint
-# Tout linter
-npm run gulp lints
+npm t
+```
+
+## Docs
+
+### Construction
+
+```sh
+npm run docs
+```
+
+### Surveillance
+
+```sh
+npm start
 ```
