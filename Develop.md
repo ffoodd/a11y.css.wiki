@@ -1,25 +1,31 @@
 ## Install dependencies
 
 ```sh
-# Install dependencies
-bundle install
-npm install
+npm ci
 ```
 
 ## Compilation
 
 ```sh
-# Compile SCSS
-npm run gulp
+npm run build
 ```
 
 ## Linting
 
 ```sh
-# Lint SCSS
-npm run gulp scss-lint
-# Lint CSS
-npm run gulp css-lint
-# Lint everything!
-npm run gulp lints
+npm t
+```
+
+## Docs
+
+### Compile
+
+```sh
+npm run docs
+```
+
+### Watch
+
+```sh
+npm start
 ```
