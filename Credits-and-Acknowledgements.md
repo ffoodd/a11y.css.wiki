@@ -45,20 +45,7 @@ They translated `a11y.css`' messages:
 * [@GeorgeGkas](https://github.com/GeorgeGkas) for Greek translation
 * [@Mona1988](https://github.com/Mona1988) for Arabic translation
 * [@Dionakra](https://github.com/Dionakra) (again) for Spanish translation
-
-They took time to open a few issues:
-
-* [@goetsu](https://twitter.com/goetsu)
-* [@Twikito](https://twitter.com/twikito)
-* [@olamedia](https://github.com/olamedia)
-* [@bartveneman](http://bveneman.nl/)
-* [@olivares](https://twitter.com/olivares)
-* [@vibby](https://twitter.com/vibby0)
-* [@accesbilis](https://twitter.com/accesbilis)
-* [@arkhi](https://github.com/arkhi)
-* [@yoshuawuyts](https://github.com/yoshuawuyts)
-* [@Cedric-ruiu](https://github.com/cedric-ruiu)
-* [@sunnywalker](https://github.com/sunnywalker)
+* [@zwiastunsw](https://github.com/zwiastunsw) and [@wojsmol](https://github.com/wojsmol) for Polish translation
 
 They inspired some tests or tricks:
 * [@matuzo](https://github.com/matuzo) and [@Schepp](https://github.com/Schepp)
