@@ -46,7 +46,7 @@ Et ça devrait aller ! Si vous souhaitez en apprendre plus sur les divers _bugs_
 ## Fichier CSS
 
 Vous trouverez les fichiers CSS statiques dans le dossier `/css`.
-Ces fichiers sont disponibles en Français, Anglais, Chinois, Grec, Russe, Portugais et Arabe — en version complète ou nivelée.
+Ces fichiers sont disponibles en Français, Anglais, Chinois, Grec, Russe, Portugais, Arabe et Polonais — en version complète ou nivelée.
 Vous pouvez simplement les récupérer et les ajouter à vos outils de développements statiques, comme n’importe quel fichier CSS.
 
 ```
