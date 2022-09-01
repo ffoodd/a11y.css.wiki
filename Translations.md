@@ -1,4 +1,4 @@
-`a11y.css` currently exists in English, French, Chinese, Russian, Portuguese, Arabic, Greek and Spanish: you'll find all those files in the [css](https://github.com/ffoodd/a11y.css/tree/master/css) folder. That being said, translating `a11y.css` in another language is quite easy to do.
+`a11y.css` currently exists in English, French, Chinese, Russian, Portuguese, Arabic, Greek, Spanish and Polish: you'll find all those files in the [css](https://github.com/ffoodd/a11y.css/tree/master/css) folder. That being said, translating `a11y.css` in another language is quite easy to do.
 
 1. Add a translation file in [`sass/locales` folder](https://github.com/ffoodd/a11y.css/blob/main/sass/locales/) named after your language (e.g. `_fr.scss`);
 
