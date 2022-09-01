@@ -46,20 +46,7 @@ Ils ont traduit les messages d'`a11y.css` :
 * [@GeorgeGkas](https://github.com/GeorgeGkas) pour la version grecque
 * [@Mona1988](https://github.com/Mona1988) pour la version arabe
 * [@Dionakra](https://github.com/Dionakra) (encore) pour la version espagnole
-
-Et ils ont pris le temps d’ouvrir des issues :
-
-* [@goetsu](https://twitter.com/goetsu)
-* [@Twikito](https://twitter.com/twikito)
-* [@olamedia](https://github.com/olamedia)
-* [@bartveneman](http://bveneman.nl/)
-* [@olivares](https://twitter.com/olivares)
-* [@vibby](https://twitter.com/vibby0)
-* [@accesbilis](https://twitter.com/accesbilis)
-* [@arkhi](https://github.com/arkhi)
-* [@yoshuawuyts](https://github.com/yoshuawuyts)
-* [@Cedric-ruiu](https://github.com/cedric-ruiu)
-* [@sunnywalker](https://github.com/sunnywalker)
+* [@zwiastunsw](https://github.com/zwiastunsw) et [@wojsmol](https://github.com/wojsmol) pour la version polonaise
 
 Ils sont à la source de certains tests ou astuces:
 * [@matuzo](https://github.com/matuzo) et [@Schepp](https://github.com/Schepp)
