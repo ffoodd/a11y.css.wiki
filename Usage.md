@@ -48,7 +48,7 @@ issue [#201](https://github.com/ffoodd/a11y.css/issues/201) opened and documente
 ## CSS file
 
 You will find static CSS files in the `/css` folder.
-CSS files are available in French, English, Greek, Arabic, Portugese, Russian, Chinese and Polish — and leveled or full.
+CSS files are available in French, English, Spanish, Greek, Arabic, Portugese, Russian, Chinese and Polish — and leveled or full.
 You can simply download it and add it to your usual stack, just like any CSS.
 
 
