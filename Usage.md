@@ -2,7 +2,7 @@ You can use `a11y.css` in multiple ways.
 
 ## Add-on for Firefox and Chrome
 
-Thanks to @notabene, a webextension is available for both [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=fr) and [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/).
+Thanks to @notabene, a webextension is available for both [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=fr) and [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/). [Check out a11y.css webextension's repository](https://github.com/ffoodd/a11y.css-webextension).
 
 It provides some nice features not included in the main CSS file (for now), such as:
 
@@ -26,7 +26,7 @@ You can easily use the latest version of this stylesheet by adding this *bookmar
 javascript:(function(){a11ycss=document.createElement('LINK');a11ycss.href='https://rawgit.com/ffoodd/a11y.css/master/css/a11y-en.css';a11ycss.rel='stylesheet';a11ycss.media='all';document.body.appendChild(a11ycss);})();
 ```
 
-You can also generate your own bookmarklet (choosing language and minimum level) on [the dedicated page](http://ffoodd.github.io/a11y.css/) then directly drag it to your bookmarks. Isn’t it handy?
+You can use [any of the compiled CSS files](https://github.com/ffoodd/a11y.css/tree/main/css) as a bookmarklet, to chose language and minimum level.
 
 However, you'll need to refresh your page to get rid off this CSS…
 
@@ -47,12 +47,17 @@ issue [#201](https://github.com/ffoodd/a11y.css/issues/201) opened and documente
 
 ## CSS file
 
-You will find static CSS files in the `/css` folder.
+You will find [static CSS files in the `/css` folder](https://github.com/ffoodd/a11y.css/tree/main/css).
 CSS files are available in French, English, Spanish, Greek, Arabic, Portugese, Russian, Chinese and Polish — and leveled or full.
+
+### Direct download
+
 You can simply download it and add it to your usual stack, just like any CSS.
 
+### Package manager
 
+You may use a11y.css as any dependency, through npm:
 ```
 npm install a11y.css
 ```
-Or Yarn, or Bower if you're stuck in 2009.
+Or Yarn — or Bower if you're stuck in 2009.
