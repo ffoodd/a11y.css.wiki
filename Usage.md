@@ -2,7 +2,7 @@ You can use `a11y.css` in multiple ways.
 
 ## Add-on for Firefox and Chrome
 
-Thanks to @notabene, a webextension is available for both [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=fr) and [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/). [Check out a11y.css webextension's repository](https://github.com/ffoodd/a11y.css-webextension).
+Thanks to [@notabene](https://github.com/notabene), a webextension is available for both [Chrome](https://chrome.google.com/webstore/detail/a11ycss/iolfinldndiiobhednboghogkiopppid?hl=fr) and [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/a11ycss/). [Check out a11y.css webextension's repository](https://github.com/ffoodd/a11y.css-webextension).
 
 It provides some nice features not included in the main CSS file (for now), such as:
 
