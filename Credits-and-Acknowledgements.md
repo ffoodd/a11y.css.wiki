@@ -46,6 +46,7 @@ They translated `a11y.css`' messages:
 * [@Mona1988](https://github.com/Mona1988) for Arabic translation
 * [@Dionakra](https://github.com/Dionakra) (again) for Spanish translation
 * [@zwiastunsw](https://github.com/zwiastunsw) and [@wojsmol](https://github.com/wojsmol) for Polish translation
+* [@Kilian](https://github.com/Kilian) for Dutch translation
 
 They inspired some tests or tricks:
 * [@matuzo](https://github.com/matuzo) and [@Schepp](https://github.com/Schepp)
