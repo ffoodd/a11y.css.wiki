@@ -13,7 +13,6 @@
 
 Your PR diff should:
 * add `/sass/locales/_<your-language>.scss`;
-* add 4 SCSS files in `/sass/`;
-* add 4 CSS files in `/CSS/`.
+* add 4 SCSS files in `/sass/`.
 
 Done!
